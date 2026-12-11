@@ -932,6 +932,32 @@ html.tiene-js .lamina__velo{display:block}
 }
 .pieza-web__cat span{opacity:.5;margin-inline:.35rem}
 .pieza-web__txt{color:var(--hueso-tenue);font-size:.98rem}
+.pieza-web__enlace{
+  display:inline-block;
+  margin-top:.8rem;
+  font-size:.78rem;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--oro);
+  border-bottom:1px solid currentColor;
+  opacity:.85;
+}
+.pieza-web__enlace:hover{opacity:1}
+.pieza-web--pendiente{cursor:default}
+.pieza-web__ventana--pendiente{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  aspect-ratio:2.2;
+  background:var(--terciopelo-alto);
+}
+.pieza-web__pendiente-txt{
+  font-size:.72rem;
+  letter-spacing:.28em;
+  text-transform:uppercase;
+  color:var(--hueso-tenue);
+  opacity:.6;
+}
 
 /* ───────────────────────────────────────────
    III · EL GABINETE
